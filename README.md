@@ -1,5 +1,5 @@
 ## hey there 👋 i'm rianna!
-i'm a **ux design** student @ **depaul**, focused on creating **intuitive, thoughtful designs**.  
+i'm a **ux design** enthusiast and recent grad from **depaul**, focused on creating **intuitive, thoughtful designs**.  
 
 **what i'm into lately** 🌱<ul><li>analyzing real-world UX flows (usually unintentionally)</li><li>bookmarking design portfolios for "research"</li><li>keeping the 10+ dev tutorials open in tabs i swear i'll come back to</li></ul>
 ### my current skills 💻 <br>
